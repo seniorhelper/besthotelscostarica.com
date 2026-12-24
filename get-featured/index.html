@@ -53,7 +53,7 @@ a{color:inherit;}
 .ad::after{content:'';position:absolute;top:0;left:-50%;width:36%;height:100%;background:linear-gradient(110deg,transparent,rgba(255,255,255,.7),transparent);transform:skewX(-16deg);animation:sweep 4.4s ease-in-out infinite;}
 @keyframes sweep{0%{left:-50%}60%{left:142%}100%{left:142%}}
 .ad-in{position:relative;z-index:2;padding:14px 22px;}
-.ad-tag{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay);display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:4px;}
+.ad-tag{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--clay-t,#a05e25);display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:4px;}
 .ad-tag::before,.ad-tag::after{content:'';width:18px;height:1px;background:var(--amber);}
 .ad-title{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.16rem;color:var(--forest);line-height:1.15;}
 .ad-sub{font-size:12.5px;color:var(--ink-soft);margin-top:3px;}
@@ -75,15 +75,15 @@ header{position:sticky;top:0;z-index:1000;background:rgba(251,246,236,.92);backd
 .brand{display:flex;align-items:center;gap:13px;text-decoration:none;flex-shrink:0;}
 .brand svg{width:46px;height:46px;flex-shrink:0;}
 .brand .bt b{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:20px;color:var(--forest);display:block;line-height:1;letter-spacing:-.3px;}
-.brand .bt b i{font-style:normal;color:var(--clay);}
-.brand .bt span{font-size:9px;letter-spacing:2.8px;text-transform:uppercase;color:var(--moss);display:block;margin-top:3px;font-weight:600;}
+.brand .bt b i{font-style:normal;color:var(--clay-t,#a05e25);}
+.brand .bt span{font-size:9px;letter-spacing:2.8px;text-transform:uppercase;color:var(--moss-t,#327d57);display:block;margin-top:3px;font-weight:600;}
 nav.nv{display:flex;align-items:center;gap:25px;}
 nav.nv a{color:var(--ink);text-decoration:none;font-size:14.5px;font-weight:500;position:relative;}
 nav.nv a::after{content:'';position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--clay);transition:width .25s;}
 nav.nv a:hover::after{width:100%;}
 .hr{display:flex;align-items:center;gap:16px;flex-shrink:0;}
 .hphone{text-align:right;text-decoration:none;line-height:1.1;}
-.hphone span{font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:var(--moss);display:block;}
+.hphone span{font-size:9px;letter-spacing:1.4px;text-transform:uppercase;color:var(--moss-t,#327d57);display:block;}
 .hphone b{font-size:15.5px;color:var(--forest);font-weight:700;font-family:'Outfit',sans-serif;}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-weight:600;text-decoration:none;cursor:pointer;border:none;transition:transform .18s,box-shadow .18s,background .18s;line-height:1;font-family:'Outfit',sans-serif;}
 .btn-amber{background:var(--amber);color:var(--forest);padding:13px 22px;border-radius:40px;}
@@ -122,11 +122,11 @@ nav.nv a:hover::after{width:100%;}
 
 /* sections */
 section.b{padding:88px 0;position:relative;}
-.ey{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--clay);display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;}
+.ey{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--clay-t,#a05e25);display:inline-flex;align-items:center;gap:10px;margin-bottom:18px;}
 .ey::before{content:'';width:30px;height:2px;background:var(--amber);}
 .ey.c{justify-content:center;}
 h2.s{font-family:'Inter','Outfit',sans-serif;font-size:clamp(2.1rem,4.4vw,3.4rem);font-weight:900;line-height:1.05;letter-spacing:-.8px;color:var(--forest);margin-bottom:18px;}
-h2.s em{font-style:normal;color:var(--clay);}
+h2.s em{font-style:normal;color:var(--clay-t,#a05e25);}
 .lead{font-size:1.17rem;color:var(--ink-soft);max-width:64ch;}
 p.t{font-size:1.07rem;color:var(--ink-soft);max-width:70ch;margin-bottom:18px;}
 p.t strong{color:var(--ink);}
@@ -136,7 +136,7 @@ p.t strong{color:var(--ink);}
 .band-forest h2.s{color:var(--cream);} .band-forest .lead,.band-forest p.t{color:rgba(217,239,225,.84);}
 .band-forest .ey{color:var(--gold);} .band-forest .ey::before{background:var(--gold);}
 .band-cream{background:var(--cream);}
-.dropc::first-letter{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:4.6rem;line-height:.7;float:left;color:var(--clay);padding:10px 14px 0 0;}
+.dropc::first-letter{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:4.6rem;line-height:.7;float:left;color:var(--clay-t,#a05e25);padding:10px 14px 0 0;}
 
 /* intro split */
 .isplit{display:grid;grid-template-columns:1.45fr 1fr;gap:54px;align-items:start;}
@@ -169,12 +169,12 @@ p.t strong{color:var(--ink);}
 .mresult.on{display:block;animation:fade .5s ease;}
 @keyframes fade{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
 .mrcard{border:1.5px solid var(--moss);background:linear-gradient(135deg,#fff,var(--mist));border-radius:18px;padding:28px;}
-.mrcard .lab{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay);font-weight:700;}
+.mrcard .lab{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--clay-t,#a05e25);font-weight:700;}
 .mrcard h4{font-family:'Inter','Outfit',sans-serif;font-size:1.7rem;color:var(--forest);margin:6px 0 10px;}
 .mrcard p{font-size:1rem;color:var(--ink-soft);line-height:1.65;margin-bottom:16px;}
 .mrchips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px;}
 .mrchip{font-size:12px;font-weight:500;background:rgba(29,106,79,.1);color:var(--forest);padding:5px 12px;border-radius:30px;}
-.mreset{background:none;border:none;color:var(--moss);font-weight:600;font-size:13px;cursor:pointer;margin-top:8px;}
+.mreset{background:none;border:none;color:var(--moss-t,#327d57);font-weight:600;font-size:13px;cursor:pointer;margin-top:8px;}
 .mback{background:none;border:none;color:var(--ink-soft);font-weight:600;font-size:13px;cursor:pointer;}
 .mnav-row{display:flex;justify-content:space-between;align-items:center;margin-top:20px;}
 
@@ -184,7 +184,7 @@ p.t strong{color:var(--ink);}
 .type:hover{background:var(--cream);}
 .type svg{width:50px;height:50px;margin-bottom:16px;}
 .type h3{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.32rem;color:var(--forest);margin-bottom:8px;}
-.type .price{font-family:'Outfit',sans-serif;font-weight:700;font-size:.9rem;color:var(--clay);margin-bottom:10px;letter-spacing:.3px;}
+.type .price{font-family:'Outfit',sans-serif;font-weight:700;font-size:.9rem;color:var(--clay-t,#a05e25);margin-bottom:10px;letter-spacing:.3px;}
 .type p{font-size:.96rem;color:var(--ink-soft);line-height:1.6;}
 
 /* regions */
@@ -195,7 +195,7 @@ p.t strong{color:var(--ink);}
 .region-art svg{position:absolute;inset:0;width:100%;height:100%;}
 .region-art .rname{position:absolute;left:22px;bottom:16px;font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.45rem;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.4);z-index:2;}
 .region-body{padding:24px 26px 26px;}
-.region-body .rtag{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--clay);font-weight:700;}
+.region-body .rtag{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--clay-t,#a05e25);font-weight:700;}
 .region-body p{font-size:.96rem;color:var(--ink-soft);line-height:1.62;margin:8px 0 14px;}
 .region-body .rstays{display:flex;flex-wrap:wrap;gap:6px;}
 .region-body .rstays span{font-size:12px;color:var(--jade);font-weight:500;background:rgba(63,158,110,.1);padding:3px 10px;border-radius:20px;}
@@ -216,15 +216,15 @@ p.t strong{color:var(--ink);}
 .feat-ic{width:60px;height:60px;border-radius:16px;display:flex;align-items:center;justify-content:center;background:var(--cream);}
 .feat-ic svg{width:32px;height:32px;}
 .feat h4{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.28rem;color:var(--forest);margin-bottom:6px;}
-.feat h4 .badge{font-family:'Outfit',sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--moss);background:rgba(63,158,110,.12);border-radius:20px;padding:3px 9px;margin-left:8px;vertical-align:middle;}
+.feat h4 .badge{font-family:'Outfit',sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:#256244;background:rgba(63,158,110,.12);border-radius:20px;padding:3px 9px;margin-left:8px;vertical-align:middle;}
 .feat p{font-size:1rem;color:var(--ink-soft);line-height:1.65;}
-.feat p a{color:var(--clay);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(201,118,47,.3);}
+.feat p a{color:var(--clay-t,#a05e25);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(201,118,47,.3);}
 
 /* tips */
 .tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;}
 .tip{background:var(--paper);padding:30px 26px;transition:.25s;}
 .tip:hover{background:var(--cream);}
-.tip .tn{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.8rem;color:var(--amber);line-height:1;margin-bottom:10px;}
+.tip .tn{font-family:'Inter','Outfit',sans-serif;font-weight:900;font-size:1.8rem;color:#a8740f;line-height:1;margin-bottom:10px;}
 .tip h4{font-family:'Inter','Outfit',sans-serif;font-weight:600;font-size:1.12rem;color:var(--forest);margin-bottom:8px;}
 .tip p{font-size:.94rem;color:var(--ink-soft);line-height:1.6;}
 
@@ -246,8 +246,8 @@ p.t strong{color:var(--ink);}
 .faq{max-width:860px;margin:0 auto;}
 .fitem{border-bottom:1px solid var(--line);}
 .fq{width:100%;background:none;border:none;text-align:left;padding:24px 0;font-family:'Inter','Outfit',sans-serif;font-weight:600;font-size:1.12rem;color:var(--forest);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:18px;}
-.fq:hover{color:var(--clay);}
-.fic{flex-shrink:0;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--moss);color:var(--moss);display:flex;align-items:center;justify-content:center;font-size:18px;transition:.3s;}
+.fq:hover{color:var(--clay-t,#a05e25);}
+.fic{flex-shrink:0;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--moss);color:var(--moss-t,#327d57);display:flex;align-items:center;justify-content:center;font-size:18px;transition:.3s;}
 .fitem.open .fic{background:var(--moss);color:#fff;transform:rotate(45deg);}
 .fa{max-height:0;overflow:hidden;transition:max-height .4s ease;}
 .fitem.open .fa{max-height:420px;}
@@ -279,11 +279,11 @@ p.t strong{color:var(--ink);}
 /* footer */
 footer{background:var(--forest);color:rgba(217,239,225,.6);padding:62px 0 26px;}
 .fgrid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:42px;}
-.fbrand p{font-size:.92rem;line-height:1.7;color:rgba(217,239,225,.5);margin:16px 0;max-width:38ch;}
+.fbrand p{font-size:.92rem;line-height:1.7;color:rgba(217,239,225,.68);margin:16px 0;max-width:38ch;}
 .fcontact a{display:flex;align-items:center;gap:9px;color:var(--gold);text-decoration:none;font-weight:600;font-size:14px;margin-bottom:9px;}
 .fcol h5{color:var(--cream);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px;font-family:'Outfit',sans-serif;}
 .fcol ul{list-style:none;display:flex;flex-direction:column;gap:10px;}
-.fcol ul a{color:rgba(217,239,225,.55);text-decoration:none;font-size:14px;}
+.fcol ul a{color:rgba(217,239,225,.68);text-decoration:none;font-size:14px;}
 .fcol ul a:hover{color:var(--gold);}
 .fbot{border-top:1px solid rgba(217,239,225,.12);padding-top:24px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;}
 .powered a{color:var(--gold);text-decoration:none;font-weight:600;}
@@ -369,10 +369,15 @@ nav.nv{gap:16px;} nav.nv a{white-space:nowrap;font-size:14px;}
 .heart{display:inline-block;width:16px;height:16px;color:#E11D48;animation:beat 1.3s infinite}
 @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.18)}60%{transform:scale(1)}}
 @media (prefers-reduced-motion:reduce){.heart{animation:none}}
+.fbrand .bt span,footer .brand .bt span{color:#4fbb86}.fbrand .bt b i,footer .brand .bt b i{color:#de9350}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://besthotelscostarica.com/get-featured/#service","name":"Featured property listing","serviceType":"Featured listing for hotels and vacation rentals","description":"Costa Rica trips are planned region by region, from Guanacaste beaches to Arenal and the Osa. Featured puts your property near the top of the matching section with a photo and a link to book direct.","provider":{"@type":"Organization","name":"Best Hotels in Costa Rica","url":"https://besthotelscostarica.com/","telephone":"+1-800-481-8638","parentOrganization":{"@type":"Organization","name":"Eye To Ad Media","url":"https://www.eyetoad.com/"}},"areaServed":"Costa Rica","offers":[{"@type":"Offer","name":"Featured stay (monthly)","sku":"STAY-FEATURED-M","price":"39.00","priceCurrency":"USD","priceSpecification":{"@type":"UnitPriceSpecification","price":"39.00","priceCurrency":"USD","billingDuration":"P1M","unitText":"month"},"availability":"https://schema.org/InStock","url":"https://besthotelscostarica.com/get-featured/#plans"}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Best Hotels in Costa Rica","item":"https://besthotelscostarica.com/"},{"@type":"ListItem","position":2,"name":"Get featured","item":"https://besthotelscostarica.com/get-featured/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is a basic listing free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Hotels, eco-lodges and boutique stays in Costa Rica can request a free basic listing on Best Hotels in Costa Rica. We confirm you own or manage the property first. Featured is optional at $39 a month."}},{"@type":"Question","name":"What does Featured include?","acceptedAnswer":{"@type":"Answer","text":"Top placement in the eco-lodge, beach resort and boutique sections on Best Hotels in Costa Rica, a Featured badge, one photo, a short pitch and a direct link to book with you. Change the photo or seasonal offer whenever you like."}},{"@type":"Question","name":"Do you guarantee bookings?","acceptedAnswer":{"@type":"Answer","text":"No. We promise the placement and that it’s live, labeled and linked to your booking page. Guests still choose on price, reviews, photos and dates."}},{"@type":"Question","name":"Why are paid links marked sponsored?","acceptedAnswer":{"@type":"Answer","text":"Search engines ask sites to label paid links with rel=\"sponsored\". Doing it right keeps the guide trustworthy for travelers and protects your own website from looking like it bought links."}},{"@type":"Question","name":"Can I cancel?","acceptedAnswer":{"@type":"Answer","text":"Yes. Give 30 days’ written notice at eyetoad.com/cancel/ or by email to our contact address. Your Featured spot stays live through the notice period; charges during the notice period still apply. All sales are final."}}]}]}</script>
 <script src="https://usabusinesssearch.com/secure-checkout/checkout.js" defer></script>
 <script src="/lead-send.js" defer></script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 
@@ -478,8 +483,8 @@ nav.nv{gap:16px;} nav.nv a{white-space:nowrap;font-size:14px;}
   <label>Anything we should know? (optional)<textarea name="message" rows="4"></textarea></label>
   <button class="scx-btn" type="submit">Request my free listing</button>
   <p class="scx-note" id="scx-form-msg" role="status" aria-live="polite">We reply within one business day and only use your details to set up your listing.</p>
-</form>
-<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php#'+f.getAttribute('data-a')+'@'+f.getAttribute('data-b');f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
+<p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
+<script>(function(){var f=document.getElementById('scx-free-form');if(!f)return;var t0=Date.now();f.action='https://clients.eyetoad.com/lead/send.php';f.addEventListener('submit',function(e){if(Date.now()-t0<3000||(f._honey&&f._honey.value)){e.preventDefault();var m=document.getElementById('scx-form-msg');if(m)m.textContent='One moment, please check your details and try again.';}});if(/[?&]sent=1/.test(location.search)){var m=document.getElementById('scx-form-msg');if(m)m.textContent='Thanks, we got your request. We will reply within one business day.';}})();</script>
 </div></section>
 <section id="faq" aria-labelledby="faq-h"><div class="scx-w">
   <h2 id="faq-h">Questions owners ask</h2>
@@ -538,6 +543,7 @@ nav.nv{gap:16px;} nav.nv a{white-space:nowrap;font-size:14px;}
       <div class="powered">🌿 Powered by <a href="https://www.eyetoad.com" target="_blank" rel="noopener nofollow">Eye To Ad Media</a> · Digital Marketing &amp; SEO</div>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <div class="heart-line"><a href="https://www.eyetoad.com/" target="_blank" rel="noopener nofollow"><svg class="heart" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.3 3 4.5 6.7 4.5c2.2 0 3.6 1.2 5.3 3.1 1.7-1.9 3.1-3.1 5.3-3.1 3.7 0 5.8 3.8 4.3 7.3C19.5 16.4 12 21 12 21z"/></svg>Need a website?</a></div>
 <script>try{
@@ -546,7 +552,7 @@ nav.nv{gap:16px;} nav.nv a{white-space:nowrap;font-size:14px;}
 
 }catch(e){}</script>
 <script>try{
-/* lead form + email: FormSubmit AJAX, address assembled at runtime */
+/* lead form + email: sends to our own lead server */
 (function(){
 var ES={wait:'Dale un momento al formulario y vuelve a enviarlo.',req:'Completa los campos obligatorios.',go:'Enviando…',ok:'Enviado. Te responderemos en breve.',err:'No se pudo enviar. Llama al 1-800-481-8638.'},EN={wait:'Give the form a moment, then send again.',req:'Please fill in the required fields.',go:'Sending…',ok:"Sent. We'll get back to you shortly.",err:'That did not go through. Please call 1-800-481-8638.'};
 function M(k){return ((document.documentElement.lang||'').indexOf('es')===0?ES:EN)[k];}
@@ -561,7 +567,7 @@ var hp=f.querySelector('[name="_honey"]');if(hp&&hp.value)return;
 if(Date.now()-t0<3500){say(M('wait'));return;}
 var rq=f.querySelectorAll('[required]');for(var n=0;n<rq.length;n++){var r=rq[n];if((r.type==='checkbox'&&!r.checked)||!String(r.value||'').trim()){say(M('req'));r.focus();return;}}
 var b=f.querySelector('[type="submit"]');if(b)b.disabled=true;say(M('go'));
-fetch('https://formsubmit.co/ajax/'+addr(f),{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
+fetch('https://clients.eyetoad.com/lead/send.php',{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)})
 .then(function(r){if(!r.ok)throw 0;return r.json();})
 .then(function(d){if(d&&String(d.success)==='false')throw 0;say(M('ok'));f.reset();})
 .catch(function(){say(M('err'));})
